@@ -25,5 +25,5 @@ Hi there! 👋 I'm a developer sharing my learning curve.
 ### 📫 Contact Me
 
 - 📷 [Guns.lol](https://guns.lol/polinz)
-- 🐦 [X / Twitter](https://x.com/Polinzfr)
+- 🎮 [Discord](discord.gg/sTgkUKKc4Q)
 - 📧 polinzfr@proton.me
